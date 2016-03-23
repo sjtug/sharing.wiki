@@ -3,4 +3,4 @@
 
 Shanghai Jiaotong University Linux User Group(SJTUG)
 
-https://www.sjtug.org
+http://www.sjtug.org
