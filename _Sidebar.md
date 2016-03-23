@@ -1,0 +1,1 @@
+![sjtug-logo-small](https://cloud.githubusercontent.com/assets/8121231/13982139/36d7097e-f123-11e5-9e07-7eb281fc90b5.png)
