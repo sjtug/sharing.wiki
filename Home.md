@@ -7,5 +7,6 @@ Here is a brief list of previous sharings:
  - 2016-05-21 **Rust introduction** by Yuning Zhang @codeworm96: https://github.com/sjtug/sharing/tree/master/2016-05-21
  - 2016-10-04 **PLT talk** by Shao Cheng & Zesen Qian: https://github.com/sjtug/sharing/tree/master/2016-10-04
  - 2016-10-16 **C++11 Memory model** by Xiao Jia: https://github.com/sjtug/sharing/tree/master/2016-10-16
+ - 2016-10-29 **Simple Physics Engine** by @TimerChen: https://github.com/sjtug/sharing/tree/master/2016-10-29
 
 If you are the presenter of a sharing, please add your wiki page to the list above
