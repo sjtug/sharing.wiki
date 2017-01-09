@@ -8,5 +8,6 @@ Here is a brief list of previous sharings:
  - 2016-10-04 **PLT talk** by Shao Cheng & Zesen Qian: https://github.com/sjtug/sharing/tree/master/2016-10-04
  - 2016-10-16 **C++11 Memory model** by Xiao Jia: https://github.com/sjtug/sharing/tree/master/2016-10-16
  - 2016-10-29 **Simple Physics Engine** by @TimerChen: https://github.com/sjtug/sharing/tree/master/2016-10-29
+ - 2017-01-08 **HaLVM: GHC Running on Xen** by @izgzhen: https://github.com/sjtug/sharing/tree/master/2017-01-08
 
 If you are the presenter of a sharing, please add your wiki page to the list above
