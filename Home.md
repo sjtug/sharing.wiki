@@ -10,5 +10,7 @@ Here is a brief list of previous sharings:
  - 2016-10-29 **Simple Physics Engine** by @TimerChen: https://github.com/sjtug/sharing/tree/master/2016-10-29
  - 2017-01-08 **HaLVM: GHC Running on Xen** by @izgzhen: https://github.com/sjtug/sharing/tree/master/2017-01-08
  - 2017-06-29 **History of Free and Open Source Software** by @htfy96: https://github.com/sjtug/sharing/tree/master/2017-06-29
+ - 2017-07-14 **Git tutorial** by @chasezhang: https://github.com/sjtug/sharing/tree/master/2017-07-14
+ - 2017-07-20 **Haskell school of Music** by @codeworm96 https://github.com/sjtug/sharing/tree/master/2017-07-20
 
 If you are the presenter of a sharing, please add your wiki page to the list above
