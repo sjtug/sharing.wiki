@@ -13,6 +13,6 @@ Here is a brief list of previous sharings:
  - 2017-07-14 **Git tutorial** by @chasezhang: https://github.com/sjtug/sharing/tree/master/2017-07-14
  - 2017-07-20 **Haskell school of Music** by @codeworm96 https://github.com/sjtug/sharing/tree/master/2017-07-20
  - 2017-10-28 **Measurement and Analysis of System Performance** by @stfairy https://github.com/sjtug/sharing/tree/master/2017-10-28
- - 2018-03-10 (**A Brief Intro to FOSS, Linux & SJTUG** by @htfy96, **Web Application Dev in Python** by @Evensgn) https://github.com/sjtug/sharing/tree/master/2016-05-21
+ - 2018-03-10 (**A Brief Intro to FOSS, Linux & SJTUG** by @htfy96, **Web Application Dev in Python** by @Evensgn) https://github.com/sjtug/sharing/tree/master/2018-03-10
 
 If you are the presenter of a sharing, please add your wiki page to the list above
