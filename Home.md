@@ -18,5 +18,6 @@ Here is a brief list of previous sharings:
 https://github.com/sjtug/sharing/tree/master/2018-03-31
  - 2018-04-22 **Rust and memory safety** by @codeworm96 https://github.com/sjtug/sharing/tree/master/2018-04-22
  - 2018-05-12 **Cooperative Training** by @desire2020 https://github.com/sjtug/sharing/tree/master/2018-05-12
+ - 2018-07-03 **Git Basic Tutorial** by @Evensgn https://github.com/sjtug/sharing/blob/master/2018-07-03/git-tutorial.pdf
 
 If you are the presenter of a sharing, please add your wiki page to the list above
