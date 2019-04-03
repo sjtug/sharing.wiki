@@ -20,5 +20,6 @@ https://github.com/sjtug/sharing/tree/master/2018-03-31
  - 2018-05-12 **Cooperative Training** by @desire2020 https://github.com/sjtug/sharing/tree/master/2018-05-12
  - 2018-07-03 **Git Basic Tutorial** by @Evensgn https://github.com/sjtug/sharing/blob/master/2018-07-03
  - 2018-12-15 **Runtime and Compile-Time Polymorphism in C++** by @Engineev https://github.com/sjtug/sharing/blob/master/2018-12-15/
+ - 2019-04-01 **Task-Oriented Dialogue** by @camelop https://github.com/sjtug/sharing/blob/master/2019-04-01/%E4%BB%BB%E5%8A%A1%E5%9E%8B%E5%AF%B9%E8%AF%9D%E6%A6%82%E8%A7%88.pdf
 
 If you are the presenter of a sharing, please add your wiki page to the list above
