@@ -21,5 +21,6 @@ https://github.com/sjtug/sharing/tree/master/2018-03-31
  - 2018-07-03 **Git Basic Tutorial** by @Evensgn https://github.com/sjtug/sharing/blob/master/2018-07-03
  - 2018-12-15 **Runtime and Compile-Time Polymorphism in C++** by @Engineev https://github.com/sjtug/sharing/blob/master/2018-12-15/
  - 2019-04-01 **Task-Oriented Dialogue** by @camelop https://github.com/sjtug/sharing/blob/master/2019-04-01/%E4%BB%BB%E5%8A%A1%E5%9E%8B%E5%AF%B9%E8%AF%9D%E6%A6%82%E8%A7%88.pdf
+ - 2021-04-24 **如何使用 LaTeX 排版论文** by @AlexaraWu https://github.com/sjtug/sharing/blob/master/2021-04-24/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%20LaTeX%20%E6%8E%92%E7%89%88%E8%AE%BA%E6%96%87-AlexaraWu.pdf
 
 If you are the presenter of a sharing, please add your wiki page to the list above
